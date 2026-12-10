@@ -28,8 +28,8 @@ class MainActivity : AppCompatActivity() {
     private var interstitialAd: InterstitialAd? = null
     private var rewardedAd: RewardedAd? = null
 
-    private val interstitialUnitId = "ca-app-pub-3940256099942544/1033173712"
-    private val rewardedUnitId = "ca-app-pub-3940256099942544/5224354917"
+    private val interstitialUnitId = "ca-app-pub-8970917241268191/6158345974"
+    private val rewardedUnitId = "ca-app-pub-8970917241268191/3127703001"
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
