@@ -12,10 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.SugarGummy2000">
 
-        <!-- AdMob Uygulama Kimliği (Şu an Google Resmi Test App ID tanımlı, yayınlarken kendi App ID'ni yaz) -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-8970917241268191~9613220309" />
 
         <activity
             android:name=".MainActivity"
